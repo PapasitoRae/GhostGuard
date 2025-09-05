@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>GhostGuard</title>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>GhostGuard</h1>
+      <div class="chip" id="statusChip">Idle</div>
+    </header>
+
+    <section class="group">
+      <label for="url">Job URL</label>
+      <input id="url" type="url"
+             placeholder="https://boards.greenhouse.io/... or https://jobs.lever.co/... or https://...icims.com/jobs/...">
+      <button id="check">Analyze</button>
+    </section>
+
+    <section class="row">
+      <label for="themeToggle">Dark mode</label>
+      <input id="themeToggle" type="checkbox">
+    </section>
+
+    <section class="card" id="result" hidden>
+      <div class="result-row">
+        <div class="label">Result</div>
+        <div id="label" class="badge">?</div>
+      </div>
+      <div class="meta">
+        <span id="provider">provider: —</span>
+        <span id="prob">scam prob: —</span>
+      </div>
+      <ul id="evidence"></ul>
+      <!-- Removed Raw dropdown -->
+      <pre id="raw" hidden></pre>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
